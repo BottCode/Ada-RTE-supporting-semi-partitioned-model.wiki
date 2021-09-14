@@ -16,6 +16,12 @@
 
 ## Utilization quantification
 
+### Schedulability analysis comparison
+![](https://gitlab.com/thesisBottaroMattia/mcs-vs-tsp-a-comparison/uploads/9d17ada0e6c6568385d4059742d8125c/result_1.png)
+
+### Empirical utilization comparison
+![](https://gitlab.com/thesisBottaroMattia/mcs-vs-tsp-a-comparison/uploads/d998ef54ba94b18c34d8e203e783ebf5/comparison_core.png)
+
 # Experiment 2
 
 ## Reproducibility
@@ -31,8 +37,6 @@
 ![](https://gitlab.com/thesisBottaroMattia/mcs-vs-tsp-a-comparison/-/raw/develop/results/xu-burns-real-execution/results_to_be_published/results_with_cumulative_histogram/exp_2/BE_by_period.png)
 
 ![](https://gitlab.com/thesisBottaroMattia/mcs-vs-tsp-a-comparison/-/raw/develop/results/xu-burns-real-execution/results_to_be_published/results_with_cumulative_histogram/exp_2/BE_by_util.png)
-
-## Utilization quantification
 
 # Experiment 3
 
@@ -51,6 +55,11 @@
 ![](https://gitlab.com/thesisBottaroMattia/mcs-vs-tsp-a-comparison/-/raw/develop/results/xu-burns-real-execution/results_to_be_published/results_with_cumulative_histogram/exp_3/BE_by_util.png)
 
 ## Utilization quantification
+### Schedulability analysis comparison
+![](https://gitlab.com/thesisBottaroMattia/mcs-vs-tsp-a-comparison/uploads/71963afdf8297ecf0155c13c06e7c2de/result_3.png)
+
+### Empirical utilization comparison
+![](https://gitlab.com/thesisBottaroMattia/mcs-vs-tsp-a-comparison/uploads/56697343f74e76a88b21b80fb38726a5/comparison_core.png)
 
 # Experiment 4
 
@@ -69,3 +78,8 @@
 ![](https://gitlab.com/thesisBottaroMattia/mcs-vs-tsp-a-comparison/-/raw/develop/results/xu-burns-real-execution/results_to_be_published/results_with_cumulative_histogram/exp_4/BE_by_util.png)
 
 ## Utilization quantification
+### Schedulability analysis comparison
+![](https://gitlab.com/thesisBottaroMattia/mcs-vs-tsp-a-comparison/uploads/bda42ed3a4b430ca7cd24605b15dac2a/result_4.png)
+
+### Empirical utilization comparison
+![](https://gitlab.com/thesisBottaroMattia/mcs-vs-tsp-a-comparison/uploads/3021fb8cd7336edc18a4400fe33bafc7/TSP_util_for_each_core.png)
