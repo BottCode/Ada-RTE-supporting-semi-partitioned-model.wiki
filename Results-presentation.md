@@ -5,6 +5,10 @@
 
 ## Realism
 ### Overall
+| Actually schedulable | Deadline missed | Budget exceeded | Safe boundary exceeded |
+|:--------------------:|:---------------:|:---------------:|:----------------------:|
+|        88.98%        |      0.16%      |      9.27%      |          1.60%         |
+
 ![](https://gitlab.com/thesisBottaroMattia/mcs-vs-tsp-a-comparison/-/raw/develop/results/xu-burns-real-execution/results_to_be_published/results_with_cumulative_histogram/exp_1/overall_1.png)
 
 ### Guilty tasks profiling
@@ -29,6 +33,10 @@
 
 ## Realism
 ### Overall
+| Actually schedulable | Deadline missed | Budget exceeded | Safe boundary exceeded |
+|:--------------------:|:---------------:|:---------------:|:----------------------:|
+|        87.67%        |      0.16%      |      10.60%      |          1.56%         |
+
 ![](https://gitlab.com/thesisBottaroMattia/mcs-vs-tsp-a-comparison/-/raw/develop/results/xu-burns-real-execution/results_to_be_published/results_with_cumulative_histogram/exp_2/overall_2.png)
 
 ### Guilty tasks profiling
@@ -45,6 +53,10 @@
 
 ## Realism
 ### Overall
+| Actually schedulable | Deadline missed | Budget exceeded | Safe boundary exceeded |
+|:--------------------:|:---------------:|:---------------:|:----------------------:|
+|        90.93%        |      0.33%      |      8.31%      |          0.44%         |
+
 ![](https://gitlab.com/thesisBottaroMattia/mcs-vs-tsp-a-comparison/-/raw/develop/results/xu-burns-real-execution/results_to_be_published/results_with_cumulative_histogram/exp_3/overall_3.png)
 
 ### Guilty tasks profiling
@@ -68,6 +80,10 @@
 
 ## Realism
 ### Overall
+| Actually schedulable | Deadline missed | Budget exceeded | Safe boundary exceeded |
+|:--------------------:|:---------------:|:---------------:|:----------------------:|
+|        43.87%        |      0.42%      |      54.37%      |          1.35%         |
+
 ![](https://gitlab.com/thesisBottaroMattia/mcs-vs-tsp-a-comparison/-/raw/develop/results/xu-burns-real-execution/results_to_be_published/results_with_cumulative_histogram/exp_4/overall_4.png)
 
 ### Guilty tasks profiling
